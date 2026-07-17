@@ -12,7 +12,7 @@ dependencies = [
     "pillow>=11.1.0",
     "pydantic-settings>=2.8.1",
     "pydantic>=2.11.3",
-    "vllm==0.8.3",
+    "vllm==0.24.0",
 ]
 
 [build-system]
